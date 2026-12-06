@@ -138,9 +138,19 @@ h1 em {
   font-style: normal;
 }
 .hero-copy {
-  max-width: 440px;
+  max-width: 550px;
   color: var(--muted);
   font-size: 1.15rem;
+}
+.world-note {
+  max-width: 550px;
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+.world-note em,
+.name-reference em {
+  color: var(--text);
 }
 .text-link,
 .card-link,
@@ -393,6 +403,11 @@ h1 em {
 .prose {
   color: var(--muted);
   font-size: 1.1rem;
+}
+.name-reference {
+  border-left: 2px solid var(--yellow);
+  padding-left: 16px;
+  font-size: 0.98rem;
 }
 .button-link {
   display: inline-block;
